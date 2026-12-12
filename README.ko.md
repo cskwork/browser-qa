@@ -93,10 +93,10 @@ superqa run --all --site myshop --headless --var base_url=http://localhost:3000
 
 `~/.superqa/reports/<시각>-<시나리오>/`:
 
-- `report.html` - 성공/실패 배지, 단계별 스크린샷 표, 부작용 표. 단일 파일이라
-  누구에게든 그대로 전달 가능.
+- `report.html` - 성공/실패 배지, 단계별 스크린샷 표, 부작용 표. 스크린샷을
+  볼 수 있도록 실행 결과 폴더를 함께 공유하세요.
 - `report.md` - 채팅/PR에 붙여넣기용.
-- `step-NN.png` - 매 단계 스크린샷.
+- `step-NN.png` - 캡처된 단계별 스크린샷.
 
 리포트 언어는 시나리오의 `language:` 필드를 따릅니다(한국어/영어 내장).
 
