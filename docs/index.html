@@ -235,8 +235,10 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
       <div class="row">
         <h3 data-l="ko">단계별 화면과 판정</h3><h3 data-l="en">A screen and a verdict per step</h3>
         <div>
-          <p data-l="ko">단계마다 스크린샷 한 장과 성공·실패 표시가 붙은 HTML 리포트. 링크 하나로 누구에게든 그대로 보냅니다.</p>
-          <p data-l="en">One HTML report with a screenshot and a pass or fail mark for every step. Send the link to anyone as it is.</p>
+          <p data-l="ko">HTML 리포트에서 단계별 결과와 캡처된 스크린샷을 확인할 수 있습니다. 리포트를 공유할 때는 <code>report.html</code>과 <code>step-*.png</code>를 같은 폴더에 두세요. 실패한 실행의 <code>trace.zip</code>이 있으면 함께 전달하세요.</p>
+          <p data-l="en">The HTML report shows step results and the screenshots captured during the run. When sharing it, keep <code>report.html</code> and the <code>step-*.png</code> files in the same folder. Include <code>trace.zip</code> when a failed run produces one.</p>
+          <p data-l="ko">공유 서버에 예제 리포트를 게시했다면 <a href="https://cloudbrowser.tv/browser-in-browser">별도 브라우저 세션</a>에서 열어 단계별 이미지가 표시되는지 확인하세요.</p>
+          <p data-l="en">If you publish a sample report on a shared test host, open it in a <a href="https://cloudbrowser.tv/browser-in-browser">separate browser session</a> and confirm that the step images load.</p>
           <div class="path">~/.superqa/reports/&lt;stamp&gt;-&lt;name&gt;/report.html</div>
         </div>
       </div>

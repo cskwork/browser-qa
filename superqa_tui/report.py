@@ -1,7 +1,7 @@
-"""Report generation: Markdown + self-contained HTML, in the scenario's language.
+"""Report generation in Markdown and HTML, in the scenario's language.
 
 Written for non-developers: plain sentences, step-by-step table, side effects
-explained in words, screenshots inline. Secret values are masked.
+explained in words, screenshots linked from the run folder. Secret values are masked.
 """
 from __future__ import annotations
 

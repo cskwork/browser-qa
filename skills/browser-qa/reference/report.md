@@ -2,10 +2,14 @@
 
 Every run writes to `~/.superqa/reports/<stamp>-<name>/`:
 
-- `report.html` - the deliverable. Open it, send it, archive it. Self-contained,
-  screenshots inline, pass/fail badges, side-effect table.
+- `report.html` - step screenshots, pass/fail badges, and the side-effect table.
+  Screenshots load from relative links to files in the same run directory.
 - `report.md` - same content for chat/PR pasting.
-- `step-NN.png` - screenshot after every step (including failures).
+- `step-NN.png` - captured step screenshot, including failed steps when capture succeeds.
+- `trace.zip` - the Playwright trace when a failed run produces one.
+
+To share a report, zip the run directory or serve its files together. Open the
+shared copy and check that the screenshots load before sending it.
 
 ## Language
 

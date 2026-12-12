@@ -100,10 +100,10 @@ to derive fixtures from the local database and how to prove a case can actually 
 
 `~/.superqa/reports/<stamp>-<scenario>/`:
 
-- `report.html` - pass/fail badges, step table with inline screenshots, side-effect
-  table. Self-contained; send it to anyone.
+- `report.html` - pass/fail badges, step table with screenshots, and side-effect
+  table. Share the run directory so its relative screenshot links work.
 - `report.md` - the same, paste-ready.
-- `step-NN.png` - screenshot after every step.
+- `step-NN.png` - captured step screenshot.
 
 Report language follows the scenario's `language:` field (Korean and English built in).
 
